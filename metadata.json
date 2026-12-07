@@ -1,0 +1,6 @@
+{
+  "name": "Everleaf AI",
+  "description": "Every great story begins with a recommendation. A warm editorial digital library powered by TF-IDF, collaborative filtering, hybrid recommendations, and Ask BookWise AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
